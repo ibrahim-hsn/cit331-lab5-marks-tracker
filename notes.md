@@ -7,4 +7,8 @@
 | C3 | 1 | 1 |
 | C4 | true | true |
 | C5 | true | false |
-| Order of D1 to D5 | d1  | d5 |
+| Order of D1 to D5 | d1  | d2 | d3 | d5 | d5 |
+
+## Hoisting, 
+Uncaught ReferenceError: Cannot access 'isPass' before initialization
+    at playground.js:2:13
