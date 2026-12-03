@@ -157,3 +157,4 @@ const prices = { tea: 120, coffee: 250 };
 for (const [item, price] of Object.entries(prices)) {
   show("I4 " + item, price);
 }
+
